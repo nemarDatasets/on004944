@@ -2,6 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset of BCI2000-compatible intraoperative ECoG with neuromorphic encoding",
+  "description": "Intraoperative electrocorticography (ECoG) recordings from 22 patients undergoing resective epilepsy surgery, acquired before and after resection. The dataset includes raw recordings and derivatives from a neuromorphic pipeline that applies real-time preprocessing and Asynchronous Delta Modulator (ADM) encoding in BCI2000, followed by processing with a hardware spiking neural network. Annotations of epileptiform patterns from both an offline algorithm and the online neuromorphic detection are provided.",
+  "methods_description": "ECoG was recorded intraoperatively in pre-resection (SITUATION1A) and post-resection (SITUATION2A) sessions. Recordings were preprocessed in real time and ADM-encoded with a custom BCI2000 module. The ADM-encoded data were processed by a DYNAP-SE hardware spiking neural network to detect epileptiform patterns.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -20,6 +22,33 @@
       "orcid": "0000-0001-9141-381X"
     }
   },
+  "keywords": [
+    {
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
+    },
+    {
+      "term": "ECoG"
+    },
+    {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
+      "term": "neuromorphic computing"
+    },
+    {
+      "term": "spiking neural network"
+    },
+    {
+      "term": "high frequency oscillations"
+    },
+    {
+      "term": "BCI2000"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds004944.v1.1.0",
@@ -63,10 +92,10 @@
       "award_number": "204651"
     }
   ],
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "2.58 GB (207 files)"
   ],
@@ -77,36 +106,8 @@
     ".json",
     ".jsonl",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "description": "Intraoperative electrocorticography (ECoG) recordings from 22 patients undergoing resective epilepsy surgery, acquired before (SITUATION1A) and after (SITUATION2A) resection. The dataset includes raw recordings and derivatives from a neuromorphic pipeline that applies BCI2000-based preprocessing and Asynchronous Delta Modulator encoding, followed by a hardware spiking neural network that detects epileptiform patterns. Annotations from both offline algorithmic detection and online neuromorphic detection are provided.",
-  "methods_description": "Raw ECoG was preprocessed in real time and encoded by a custom BCI2000 module using Asynchronous Delta Modulation. The encoded spikes were processed by a DYNAP-SE hardware spiking neural network to detect epileptiform patterns, and the results were compared with annotations from an offline software algorithm.",
-  "keywords": [
-    {
-      "term": "Electrocorticography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
-    },
-    {
-      "term": "ECoG"
-    },
-    {
-      "term": "Epilepsy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
-    },
-    {
-      "term": "neuromorphic computing"
-    },
-    {
-      "term": "spiking neural network"
-    },
-    {
-      "term": "high frequency oscillations"
-    },
-    {
-      "term": "BCI2000"
-    }
-  ],
-  "source_hash": "38a63c56af73d91d8817e2878ca630d01eb678fae7a8dd8b8e089982800e4857"
+  "source_hash": "d6c3db21abe1fbcb1a291230ad1ee2c40859bd7787873035b8e322a320d1bf40"
 }

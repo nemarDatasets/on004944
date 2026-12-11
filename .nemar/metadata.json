@@ -1,0 +1,38 @@
+{
+  "version": "2.0",
+  "dataset_id": "on004944",
+  "source": "openneuro",
+  "source_id": "ds004944",
+  "title": "Dataset of BCI2000-compatible intraoperative ECoG with neuromorphic encoding",
+  "authors": {
+    "Filippo Costa": {},
+    "Niklaus Krayenbühl": {},
+    "Georgia Ramantani": {},
+    "Ece Boran": {},
+    "Kristina König": {},
+    "Johannes Sarnthein": {}
+  },
+  "license": "CC0",
+  "dataset_type": "raw",
+  "related_identifiers": [
+    {
+      "identifier": "10.18112/openneuro.ds004944.v1.1.0",
+      "identifier_type": "DOI",
+      "relation_type": "IsIdenticalTo"
+    }
+  ],
+  "pipeline_stage": "seeded",
+  "bids_version": "1.4.0",
+  "recording_modality": [
+    "ieeg"
+  ],
+  "datatypes": [
+    "ieeg"
+  ],
+  "funding_references": [
+    {
+      "funder_name": "Swiss National Science Foundation, SNSF 204651"
+    }
+  ],
+  "acknowledgements": "We thank V. Dimakopoulos for help in reformating the data to BIDS. We acknowledge a grant awarded by the Swiss National Science Foundation (funded by the SNSF 204651 to JS and GI with GR and NK as project partners). The funders had no role in the design or analysis of the study."
+}
